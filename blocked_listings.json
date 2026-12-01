@@ -4748,5 +4748,25 @@
     "date": "2026-11-29",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/95977080#/?channel=RES_LET": {
+    "date": "2026-12-01",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "gillingham street|SW1V|2"
+  },
+  "https://www.onthemarket.com/details/20839774/": {
+    "date": "2026-12-01",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "calshot house|N1|2"
+  },
+  "https://www.onthemarket.com/details/8659209/": {
+    "date": "2026-12-01",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/95963178#/?channel=RES_LET": {
+    "date": "2026-12-01",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
   }
 }
