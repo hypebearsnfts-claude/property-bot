@@ -1,69 +1,4 @@
 {
-  "https://www.rightmove.co.uk/properties/95010534#/?channel=RES_LET": {
-    "date": "2026-11-02",
-    "price": "£3,950 pcm\n£912 pw",
-    "sig": "covent garden|WC2H|2"
-  },
-  "https://www.rightmove.co.uk/properties/95010630#/?channel=RES_LET": {
-    "date": "2026-11-02",
-    "price": "£2,750 pcm\n£635 pw",
-    "sig": "marylebone|NW8|2"
-  },
-  "https://www.rightmove.co.uk/properties/94775964#/?channel=RES_LET": {
-    "date": "2026-11-02",
-    "price": "£5,500 pcm\n£1,269 pw",
-    "sig": "st michaels street|W2|4"
-  },
-  "https://www.rightmove.co.uk/properties/94073619#/?channel=RES_LET": {
-    "date": "2026-11-02",
-    "price": "£3,250 pcm\n£750 pw",
-    "sig": "warren court|NW1|2"
-  },
-  "https://www.rightmove.co.uk/properties/95010612#/?channel=RES_LET": {
-    "date": "2026-11-02",
-    "price": "£4,767 pcm\n£1,100 pw",
-    "sig": "belgravia|SW1W|3"
-  },
-  "https://www.rightmove.co.uk/properties/93275232#/?channel=RES_LET": {
-    "date": "2026-11-02",
-    "price": "£2,600 pcm\n£600 pw",
-    "sig": "eversholt street|NW1|2"
-  },
-  "https://www.onthemarket.com/details/15723170/": {
-    "date": "2026-11-02",
-    "price": "4,550 pcm (£1,050 pw)",
-    "sig": "gore street|SW7|2"
-  },
-  "https://www.rightmove.co.uk/properties/91009920#/?channel=RES_LET": {
-    "date": "2026-11-02",
-    "price": "£8,666 pcm\n£2,000 pw",
-    "sig": "queensberry place|SW7|4"
-  },
-  "https://www.onthemarket.com/details/20674807/": {
-    "date": "2026-11-02",
-    "price": "2,750 pcm (£635 pw)",
-    "sig": "barons keep|W14|3"
-  },
-  "https://www.onthemarket.com/details/14348129/": {
-    "date": "2026-11-02",
-    "price": "3,195 pcm (£737 pw)",
-    "sig": "roberts court|N1|2"
-  },
-  "https://www.rightmove.co.uk/properties/90453129#/?channel=RES_LET": {
-    "date": "2026-11-02",
-    "price": "£2,990 pcm\n£690 pw\nGuide Price\nFURNISHED",
-    "sig": null
-  },
-  "https://www.onthemarket.com/details/7998688/": {
-    "date": "2026-11-02",
-    "price": "2,102 pcm (£485 pw)",
-    "sig": null
-  },
-  "https://www.onthemarket.com/details/20062359/": {
-    "date": "2026-11-02",
-    "price": "2,225 pcm (£513 pw)",
-    "sig": null
-  },
   "https://www.rightmove.co.uk/properties/94552647#/?channel=RES_LET": {
     "date": "2026-11-03",
     "price": "£6,067 pcm\n£1,400 pw",
@@ -361,7 +296,7 @@
   },
   "https://www.onthemarket.com/details/20707368/": {
     "date": "2026-11-06",
-    "price": "8,000 pcm (£1,846 pw)",
+    "price": "7,500 pcm (£1,731 pw)",
     "sig": null
   },
   "https://www.onthemarket.com/details/19856008/": {
@@ -521,7 +456,7 @@
   },
   "https://www.rightmove.co.uk/properties/95331045#/?channel=RES_LET": {
     "date": "2026-11-10",
-    "price": "£5,250 pcm\n£1,212 pw",
+    "price": "£4,900 pcm\n£1,131 pw",
     "sig": "medburn street|NW1|4"
   },
   "https://www.rightmove.co.uk/properties/95303982#/?channel=RES_LET": {
@@ -791,7 +726,7 @@
   },
   "https://www.onthemarket.com/details/20765892/": {
     "date": "2026-11-16",
-    "price": "3,750 pcm (£865 pw)",
+    "price": "3,500 pcm (£808 pw)",
     "sig": null
   },
   "https://www.rightmove.co.uk/properties/95524740#/?channel=RES_LET": {
@@ -836,7 +771,7 @@
   },
   "https://www.onthemarket.com/details/20769449/": {
     "date": "2026-11-17",
-    "price": "4,000 pcm (£923 pw)",
+    "price": "3,900 pcm (£900 pw)",
     "sig": null
   },
   "https://www.rightmove.co.uk/properties/95566257#/?channel=RES_LET": {
@@ -951,7 +886,7 @@
   },
   "https://www.onthemarket.com/details/20776038/": {
     "date": "2026-11-18",
-    "price": "1,550 pcm (£358 pw)",
+    "price": "1,500 pcm (£346 pw)",
     "sig": null
   },
   "https://www.rightmove.co.uk/properties/94545579#/?channel=RES_LET": {
@@ -1261,7 +1196,7 @@
   },
   "https://www.rightmove.co.uk/properties/95856867#/?channel=RES_LET": {
     "date": "2026-11-25",
-    "price": "£3,250 pcm\n£750 pw",
+    "price": "£3,000 pcm\n£692 pw",
     "sig": "sussex street|SW1V|2"
   },
   "https://www.rightmove.co.uk/properties/92469696#/?channel=RES_LET": {
@@ -1306,7 +1241,7 @@
   },
   "https://www.onthemarket.com/details/19480370/": {
     "date": "2026-11-25",
-    "price": "5,993 pcm (£1,383 pw)",
+    "price": "5,746 pcm (£1,326 pw)",
     "sig": null
   },
   "https://www.onthemarket.com/details/10863472/": {
@@ -1316,12 +1251,12 @@
   },
   "https://www.onthemarket.com/details/20629736/": {
     "date": "2026-11-25",
-    "price": "3,900 pcm (£900 pw)",
+    "price": "3,750 pcm (£865 pw)",
     "sig": null
   },
   "https://www.onthemarket.com/details/20214250/": {
     "date": "2026-11-25",
-    "price": "1,150 pcm (£265 pw)",
+    "price": "1,100 pcm (£254 pw)",
     "sig": null
   },
   "https://www.rightmove.co.uk/properties/95875113#/?channel=RES_LET": {
@@ -1592,6 +1527,66 @@
   "https://www.onthemarket.com/details/20838771/": {
     "date": "2026-12-01",
     "price": "4,299 pcm (£992 pw)",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96029304#/?channel=RES_LET": {
+    "date": "2026-12-02",
+    "price": "£4,750 pcm\n£1,096 pw",
+    "sig": "drury lane|WC2B|2"
+  },
+  "https://www.rightmove.co.uk/properties/95995707#/?channel=RES_LET": {
+    "date": "2026-12-02",
+    "price": "£3,460 pcm\n£798 pw",
+    "sig": "chapel street|NW1|3"
+  },
+  "https://www.rightmove.co.uk/properties/91009920#/?channel=RES_LET": {
+    "date": "2026-12-02",
+    "price": "£8,666 pcm\n£2,000 pw",
+    "sig": "queensberry place|SW7|4"
+  },
+  "https://www.rightmove.co.uk/properties/96013671#/?channel=RES_LET": {
+    "date": "2026-12-02",
+    "price": "£3,900 pcm\n£900 pw",
+    "sig": "inverness terrace|W2|2"
+  },
+  "https://www.onthemarket.com/details/20793241/": {
+    "date": "2026-12-02",
+    "price": "3,800 pcm (£877 pw)",
+    "sig": "barons keep|W14|3"
+  },
+  "https://www.onthemarket.com/details/8017992/": {
+    "date": "2026-12-02",
+    "price": "3,000 pcm (£692 pw)",
+    "sig": "carthusian street|EC1M|2"
+  },
+  "https://www.onthemarket.com/details/20848821/": {
+    "date": "2026-12-02",
+    "price": "3,700 pcm (£854 pw)",
+    "sig": "ann street|N1|2"
+  },
+  "https://www.onthemarket.com/details/14348129/": {
+    "date": "2026-12-02",
+    "price": "3,195 pcm (£737 pw)",
+    "sig": "roberts court|N1|2"
+  },
+  "https://www.rightmove.co.uk/properties/90453129#/?channel=RES_LET": {
+    "date": "2026-12-02",
+    "price": "£2,990 pcm\n£690 pw\nGuide Price",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/7998688/": {
+    "date": "2026-12-02",
+    "price": "2,102 pcm (£485 pw)",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/20844829/": {
+    "date": "2026-12-02",
+    "price": "1,400 pcm (£323 pw)",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/20810898/": {
+    "date": "2026-12-02",
+    "price": "1,125 pcm (£260 pw)",
     "sig": null
   }
 }

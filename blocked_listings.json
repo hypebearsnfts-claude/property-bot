@@ -4768,5 +4768,20 @@
     "date": "2026-12-01",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96012084#/?channel=RES_LET": {
+    "date": "2026-12-02",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "duke street mayfair|W1K|2"
+  },
+  "https://www.rightmove.co.uk/properties/96007281#/?channel=RES_LET": {
+    "date": "2026-12-02",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "penny house|WC1X|2"
+  },
+  "https://www.onthemarket.com/details/20851810/": {
+    "date": "2026-12-02",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "rheidol terrace|N1|2"
   }
 }
