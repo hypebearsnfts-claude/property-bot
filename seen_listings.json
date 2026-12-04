@@ -1,104 +1,4 @@
 {
-  "https://www.rightmove.co.uk/properties/95117022#/?channel=RES_LET": {
-    "date": "2026-11-04",
-    "price": "£4,767 pcm\n£1,100 pw",
-    "sig": "duke street|SW1Y|2"
-  },
-  "https://www.rightmove.co.uk/properties/95098218#/?channel=RES_LET": {
-    "date": "2026-11-04",
-    "price": "£6,500 pcm\n£1,500 pw",
-    "sig": "jermyn street|SW1Y|3"
-  },
-  "https://www.rightmove.co.uk/properties/94674438#/?channel=RES_LET": {
-    "date": "2026-11-04",
-    "price": "£4,500 pcm\n£1,038 pw",
-    "sig": "melcombe court|NW1|3"
-  },
-  "https://www.rightmove.co.uk/properties/94661973#/?channel=RES_LET": {
-    "date": "2026-11-04",
-    "price": "£4,550 pcm\n£1,050 pw",
-    "sig": "grafton way|W1T|2"
-  },
-  "https://www.onthemarket.com/details/20686274/": {
-    "date": "2026-11-04",
-    "price": "3,050 pcm (£704 pw)",
-    "sig": "sidmouth mews|WC1X|2"
-  },
-  "https://www.rightmove.co.uk/properties/39856837#/?channel=RES_LET": {
-    "date": "2026-11-04",
-    "price": "£3,748 pcm\n£865 pw",
-    "sig": "albion walk|N1|2"
-  },
-  "https://www.rightmove.co.uk/properties/95124417#/?channel=RES_LET": {
-    "date": "2026-11-04",
-    "price": "£3,000 pcm\n£692 pw",
-    "sig": "lexham gardens|W8|3"
-  },
-  "https://www.rightmove.co.uk/properties/95100483#/?channel=RES_LET": {
-    "date": "2026-11-04",
-    "price": "£4,250 pcm\n£981 pw",
-    "sig": "courtfield gardens|SW5|2"
-  },
-  "https://www.rightmove.co.uk/properties/95099388#/?channel=RES_LET": {
-    "date": "2026-11-04",
-    "price": "£4,250 pcm\n£981 pw",
-    "sig": "roland gardens|SW7|2"
-  },
-  "https://www.rightmove.co.uk/properties/95081037#/?channel=RES_LET": {
-    "date": "2026-11-04",
-    "price": "£7,025 pcm\n£1,621 pw",
-    "sig": "cromwell road|SW7|4"
-  },
-  "https://www.onthemarket.com/details/20692004/": {
-    "date": "2026-11-04",
-    "price": "3,900 pcm (£900 pw)",
-    "sig": "harrington road|SW7|2"
-  },
-  "https://www.rightmove.co.uk/properties/172444328#/?channel=RES_LET": {
-    "date": "2026-11-04",
-    "price": "£4,500 pcm\n£1,038 pw",
-    "sig": "bina gardens|SW5|2"
-  },
-  "https://www.rightmove.co.uk/properties/95015793#/?channel=RES_LET": {
-    "date": "2026-11-04",
-    "price": "£4,750 pcm\n£1,096 pw",
-    "sig": "bathurst street|W2|2"
-  },
-  "https://www.onthemarket.com/details/20548171/": {
-    "date": "2026-11-04",
-    "price": "2,800 pcm (£646 pw)",
-    "sig": "avonmore mansions|W14|2"
-  },
-  "https://www.onthemarket.com/details/20475436/": {
-    "date": "2026-11-04",
-    "price": "2,400 pcm (£554 pw)",
-    "sig": "west kensington court|W14|2"
-  },
-  "https://www.onthemarket.com/details/20324286/": {
-    "date": "2026-11-04",
-    "price": "2,167 pcm (£500 pw)",
-    "sig": "south kensington|SW7|2"
-  },
-  "https://www.onthemarket.com/details/20642633/": {
-    "date": "2026-11-04",
-    "price": "5,200 pcm (£1,200 pw)",
-    "sig": null
-  },
-  "https://www.rightmove.co.uk/properties/95064789#/?channel=RES_LET": {
-    "date": "2026-11-04",
-    "price": "£5,000 pcm\n£1,154 pw",
-    "sig": null
-  },
-  "https://www.onthemarket.com/details/20569510/": {
-    "date": "2026-11-04",
-    "price": "4,995 pcm (£1,153 pw)",
-    "sig": null
-  },
-  "https://www.onthemarket.com/details/20473771/": {
-    "date": "2026-11-04",
-    "price": "5,600 pcm (£1,292 pw)",
-    "sig": null
-  },
   "https://www.rightmove.co.uk/properties/95148345#/?channel=RES_LET": {
     "date": "2026-11-05",
     "price": "£3,575 pcm\n£825 pw",
@@ -696,7 +596,7 @@
   },
   "https://www.onthemarket.com/details/20765892/": {
     "date": "2026-11-16",
-    "price": "3,500 pcm (£808 pw)",
+    "price": "3,400 pcm (£785 pw)",
     "sig": null
   },
   "https://www.rightmove.co.uk/properties/95524740#/?channel=RES_LET": {
@@ -741,7 +641,7 @@
   },
   "https://www.onthemarket.com/details/20769449/": {
     "date": "2026-11-17",
-    "price": "3,900 pcm (£900 pw)",
+    "price": "3,800 pcm (£877 pw)",
     "sig": null
   },
   "https://www.rightmove.co.uk/properties/95566257#/?channel=RES_LET": {
@@ -1221,7 +1121,7 @@
   },
   "https://www.onthemarket.com/details/20629736/": {
     "date": "2026-11-25",
-    "price": "3,750 pcm (£865 pw)",
+    "price": "3,600 pcm (£831 pw)",
     "sig": null
   },
   "https://www.onthemarket.com/details/20214250/": {
@@ -1286,7 +1186,7 @@
   },
   "https://www.onthemarket.com/details/20637740/": {
     "date": "2026-11-26",
-    "price": "3,750 pcm (£865 pw)",
+    "price": "3,600 pcm (£831 pw)",
     "sig": null
   },
   "https://www.rightmove.co.uk/properties/94521009#/?channel=RES_LET": {
@@ -1667,6 +1567,106 @@
   "https://www.onthemarket.com/details/20863705/": {
     "date": "2026-12-03",
     "price": "3,600 pcm (£831 pw)",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96163596#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£4,000 pcm\n£923 pw",
+    "sig": "broadwick street|W1F|2"
+  },
+  "https://www.rightmove.co.uk/properties/95098218#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£6,500 pcm\n£1,500 pw",
+    "sig": "jermyn street|SW1Y|3"
+  },
+  "https://www.rightmove.co.uk/properties/96122502#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£5,850 pcm\n£1,350 pw",
+    "sig": "melcombe place|NW1|3"
+  },
+  "https://www.rightmove.co.uk/properties/96122376#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£6,000 pcm\n£1,385 pw",
+    "sig": "cosway street|NW1|3"
+  },
+  "https://www.rightmove.co.uk/properties/94674438#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£4,500 pcm\n£1,038 pw",
+    "sig": "melcombe court|NW1|3"
+  },
+  "https://www.rightmove.co.uk/properties/96166842#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£3,800 pcm\n£877 pw",
+    "sig": "wigmore street marylebone|W1U|2"
+  },
+  "https://www.rightmove.co.uk/properties/94661973#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£4,550 pcm\n£1,050 pw",
+    "sig": "grafton way|W1T|2"
+  },
+  "https://www.rightmove.co.uk/properties/39856837#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£3,748 pcm\n£865 pw",
+    "sig": "albion walk|N1|2"
+  },
+  "https://www.rightmove.co.uk/properties/95690277#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£7,500 pcm\n£1,731 pw",
+    "sig": "cromwell road|SW7|4"
+  },
+  "https://www.rightmove.co.uk/properties/95100483#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£4,750 pcm\n£1,096 pw\nPREMIUM LISTING",
+    "sig": "courtfield gardens|SW5|2"
+  },
+  "https://www.rightmove.co.uk/properties/173192012#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£5,417 pcm\n£1,250 pw",
+    "sig": "bina gardens|SW5|2"
+  },
+  "https://www.rightmove.co.uk/properties/96142272#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£3,500 pcm\n£808 pw",
+    "sig": "gloucester gardens|W2|2"
+  },
+  "https://www.rightmove.co.uk/properties/96016170#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£4,750 pcm\n£1,096 pw",
+    "sig": "bathurst street|W2|2"
+  },
+  "https://www.onthemarket.com/details/20867889/": {
+    "date": "2026-12-04",
+    "price": "2,200 pcm (£508 pw)",
+    "sig": "milson road|W14|2"
+  },
+  "https://www.onthemarket.com/details/20863775/": {
+    "date": "2026-12-04",
+    "price": "3,750 pcm (£865 pw)",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96110346#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£3,100 pcm\n£715 pw",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/95064789#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£5,000 pcm\n£1,154 pw",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96152238#/?channel=RES_LET": {
+    "date": "2026-12-04",
+    "price": "£3,600 pcm\n£831 pw",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/20473771/": {
+    "date": "2026-12-04",
+    "price": "5,600 pcm (£1,292 pw)",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/20866494/": {
+    "date": "2026-12-04",
+    "price": "6,067 pcm (£1,400 pw)",
     "sig": null
   }
 }
