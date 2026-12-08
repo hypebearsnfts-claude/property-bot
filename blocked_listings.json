@@ -4918,5 +4918,30 @@
     "date": "2026-12-08",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96238347#/?channel=RES_LET": {
+    "date": "2026-12-08",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "upper john street|W1F|2"
+  },
+  "https://www.rightmove.co.uk/properties/96251487#/?channel=RES_LET": {
+    "date": "2026-12-08",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "west tower|E14|2"
+  },
+  "https://www.onthemarket.com/details/20884026/": {
+    "date": "2026-12-08",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "brompton lodge|SW7|3"
+  },
+  "https://www.rightmove.co.uk/properties/96206979#/?channel=RES_LET": {
+    "date": "2026-12-08",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96252702#/?channel=RES_LET": {
+    "date": "2026-12-08",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
   }
 }

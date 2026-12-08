@@ -261,7 +261,7 @@
   },
   "https://www.onthemarket.com/details/20748994/": {
     "date": "2026-11-13",
-    "price": "2,750 pcm (£635 pw)",
+    "price": "2,600 pcm (£600 pw)",
     "sig": "avonmore road|W14|2"
   },
   "https://www.onthemarket.com/details/20755238/": {
@@ -291,7 +291,7 @@
   },
   "https://www.rightmove.co.uk/properties/93156027#/?channel=RES_LET": {
     "date": "2026-11-14",
-    "price": "£5,500 pcm\n£1,269 pw",
+    "price": "£5,350 pcm\n£1,235 pw",
     "sig": "evelyn mansions|SW1P|4"
   },
   "https://www.rightmove.co.uk/properties/95473812#/?channel=RES_LET": {
@@ -516,7 +516,7 @@
   },
   "https://www.onthemarket.com/details/20776038/": {
     "date": "2026-11-18",
-    "price": "1,500 pcm (£346 pw)",
+    "price": "1,400 pcm (£323 pw)",
     "sig": null
   },
   "https://www.rightmove.co.uk/properties/94545579#/?channel=RES_LET": {
@@ -1291,7 +1291,7 @@
   },
   "https://www.onthemarket.com/details/20858396/": {
     "date": "2026-12-03",
-    "price": "5,000 pcm (£1,154 pw)",
+    "price": "4,500 pcm (£1,038 pw)",
     "sig": "lexington street|W1F|3"
   },
   "https://www.onthemarket.com/details/20855868/": {
@@ -1391,7 +1391,7 @@
   },
   "https://www.rightmove.co.uk/properties/96016170#/?channel=RES_LET": {
     "date": "2026-12-04",
-    "price": "£4,750 pcm\n£1,096 pw",
+    "price": "£4,500 pcm\n£1,038 pw",
     "sig": "bathurst street|W2|2"
   },
   "https://www.onthemarket.com/details/20867889/": {
@@ -1608,5 +1608,35 @@
     "date": "2026-12-08",
     "price": "2,884 pcm (£666 pw)",
     "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96246762#/?channel=RES_LET": {
+    "date": "2026-12-08",
+    "price": "£4,100 pcm\n£946 pw",
+    "sig": "covent garden|WC2H|2"
+  },
+  "https://www.rightmove.co.uk/properties/96266772#/?channel=RES_LET": {
+    "date": "2026-12-08",
+    "price": "£7,000 pcm\n£1,615 pw",
+    "sig": "eccleston square mews|SW1V|3"
+  },
+  "https://www.rightmove.co.uk/properties/96266616#/?channel=RES_LET": {
+    "date": "2026-12-08",
+    "price": "£2,999 pcm\n£692 pw",
+    "sig": "belgrave rd|SW1V|2"
+  },
+  "https://www.rightmove.co.uk/properties/95521041#/?channel=RES_LET": {
+    "date": "2026-12-08",
+    "price": "£7,999 pcm\n£1,846 pw",
+    "sig": "princes gate mews|SW7|3"
+  },
+  "https://www.rightmove.co.uk/properties/96192906#/?channel=RES_LET": {
+    "date": "2026-12-08",
+    "price": "£5,200 pcm\n£1,200 pw",
+    "sig": "florence house|W8|3"
+  },
+  "https://www.rightmove.co.uk/properties/96252285#/?channel=RES_LET": {
+    "date": "2026-12-08",
+    "price": "£2,400 pcm\n£554 pw",
+    "sig": "hallfield estate|W2|2"
   }
 }
