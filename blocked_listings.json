@@ -4898,5 +4898,25 @@
     "date": "2026-12-04",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/171026012#/?channel=RES_LET": {
+    "date": "2026-12-08",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "southampton street|WC2E|2"
+  },
+  "https://www.rightmove.co.uk/properties/96215778#/?channel=RES_LET": {
+    "date": "2026-12-08",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "gloucester terrace|W2|3"
+  },
+  "https://www.rightmove.co.uk/properties/96213345#/?channel=RES_LET": {
+    "date": "2026-12-08",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "harrow road|W2|2"
+  },
+  "https://www.onthemarket.com/details/20868345/": {
+    "date": "2026-12-08",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
   }
 }
