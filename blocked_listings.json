@@ -4973,5 +4973,45 @@
     "date": "2026-12-10",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96329820#/?channel=RES_LET": {
+    "date": "2026-12-11",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "eaton place|SW1X|3"
+  },
+  "https://www.rightmove.co.uk/properties/94724277#/?channel=RES_LET": {
+    "date": "2026-12-11",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "hyde park gate|SW7|2"
+  },
+  "https://www.onthemarket.com/details/20833728/": {
+    "date": "2026-12-11",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "cornwall gardens|SW7|2"
+  },
+  "https://www.onthemarket.com/details/6100355/": {
+    "date": "2026-12-11",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "st mary abbots terrace|W14|4"
+  },
+  "https://www.onthemarket.com/details/20902304/": {
+    "date": "2026-12-11",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "clareville street|SW7|4"
+  },
+  "https://www.onthemarket.com/details/20902488/": {
+    "date": "2026-12-11",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/20907224/": {
+    "date": "2026-12-11",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/20906790/": {
+    "date": "2026-12-11",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
   }
 }
