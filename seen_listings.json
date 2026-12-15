@@ -1,39 +1,4 @@
 {
-  "https://www.rightmove.co.uk/properties/88331880#/?channel=RES_LET": {
-    "date": "2026-11-15",
-    "price": "£3,299 pcm\n£761 pw",
-    "sig": "lisson house 51 lisson street|NW1|3"
-  },
-  "https://www.rightmove.co.uk/properties/95417517#/?channel=RES_LET": {
-    "date": "2026-11-15",
-    "price": "£6,067 pcm\n£1,400 pw\nLIFT ACCESS",
-    "sig": "queen s gate gardens|SW7|3"
-  },
-  "https://www.rightmove.co.uk/properties/94403211#/?channel=RES_LET": {
-    "date": "2026-11-15",
-    "price": "£9,800 pcm\n£2,262 pw",
-    "sig": "petersham place|SW7|5"
-  },
-  "https://www.onthemarket.com/details/20570682/": {
-    "date": "2026-11-15",
-    "price": "3,000 pcm (£692 pw)",
-    "sig": "11 queen s gate terrace|SW7|2"
-  },
-  "https://www.onthemarket.com/details/5035861/": {
-    "date": "2026-11-15",
-    "price": "2,750 pcm (£635 pw)",
-    "sig": null
-  },
-  "https://www.onthemarket.com/details/16240817/": {
-    "date": "2026-11-15",
-    "price": "2,750 pcm (£635 pw)",
-    "sig": null
-  },
-  "https://www.onthemarket.com/details/20565012/": {
-    "date": "2026-11-15",
-    "price": "2,448 pcm (£565 pw)",
-    "sig": null
-  },
   "https://www.rightmove.co.uk/properties/94850277#/?channel=RES_LET": {
     "date": "2026-11-16",
     "price": "£3,000 pcm\n£692 pw\nPREMIUM LISTING",
@@ -1557,6 +1522,76 @@
   "https://www.onthemarket.com/details/20550728/": {
     "date": "2026-12-14",
     "price": "3,467 pcm (£800 pw)",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96432777#/?channel=RES_LET": {
+    "date": "2026-12-15",
+    "price": "£3,000 pcm\n£692 pw",
+    "sig": "gloucester place|W1U|2"
+  },
+  "https://www.rightmove.co.uk/properties/92567907#/?channel=RES_LET": {
+    "date": "2026-12-15",
+    "price": "£7,529 pcm\n£1,737 pw\nPREMIUM LISTING",
+    "sig": "gillingham street|SW1V|3"
+  },
+  "https://www.rightmove.co.uk/properties/95786487#/?channel=RES_LET": {
+    "date": "2026-12-15",
+    "price": "£9,967 pcm\n£2,300 pw\nPREMIUM LISTING",
+    "sig": "ebury mews|SW1W|3"
+  },
+  "https://www.rightmove.co.uk/properties/92678433#/?channel=RES_LET": {
+    "date": "2026-12-15",
+    "price": "£8,992 pcm\n£2,075 pw\nPREMIUM LISTING",
+    "sig": "chester square|SW1W|3"
+  },
+  "https://www.rightmove.co.uk/properties/96379296#/?channel=RES_LET": {
+    "date": "2026-12-15",
+    "price": "£2,747 pcm\n£634 pw",
+    "sig": "treaty street|N1|2"
+  },
+  "https://www.rightmove.co.uk/properties/96452880#/?channel=RES_LET": {
+    "date": "2026-12-15",
+    "price": "£3,200 pcm\n£738 pw",
+    "sig": "collingham place|SW5|2"
+  },
+  "https://www.rightmove.co.uk/properties/96435144#/?channel=RES_LET": {
+    "date": "2026-12-15",
+    "price": "£2,600 pcm\n£600 pw\nPREMIUM LISTING",
+    "sig": "marloes road|W8|2"
+  },
+  "https://www.rightmove.co.uk/properties/96132072#/?channel=RES_LET": {
+    "date": "2026-12-15",
+    "price": "£6,067 pcm\n£1,400 pw",
+    "sig": "queen s gate gardens|SW7|3"
+  },
+  "https://www.rightmove.co.uk/properties/94403211#/?channel=RES_LET": {
+    "date": "2026-12-15",
+    "price": "£9,800 pcm\n£2,262 pw",
+    "sig": "petersham place|SW7|5"
+  },
+  "https://www.rightmove.co.uk/properties/96346596#/?channel=RES_LET": {
+    "date": "2026-12-15",
+    "price": "£3,200 pcm\n£738 pw",
+    "sig": "queens gardens|W2|2"
+  },
+  "https://www.onthemarket.com/details/20956377/": {
+    "date": "2026-12-15",
+    "price": "3,250 pcm (£750 pw)",
+    "sig": "vince street|EC1V|3"
+  },
+  "https://www.rightmove.co.uk/properties/96441126#/?channel=RES_LET": {
+    "date": "2026-12-15",
+    "price": "£3,500 pcm\n£808 pw",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/5035861/": {
+    "date": "2026-12-15",
+    "price": "2,750 pcm (£635 pw)",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/20952801/": {
+    "date": "2026-12-15",
+    "price": "3,000 pcm (£692 pw)",
     "sig": null
   }
 }
