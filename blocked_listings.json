@@ -5053,5 +5053,20 @@
     "date": "2026-12-15",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": null
+  },
+  "https://www.onthemarket.com/details/20802332/": {
+    "date": "2026-12-16",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "cornwall gardens|SW7|3"
+  },
+  "https://www.rightmove.co.uk/properties/89605077#/?channel=RES_LET": {
+    "date": "2026-12-16",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/20959858/": {
+    "date": "2026-12-16",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
   }
 }
