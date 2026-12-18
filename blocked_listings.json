@@ -5108,5 +5108,35 @@
     "date": "2026-12-17",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96594681#/?channel=RES_LET": {
+    "date": "2026-12-18",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "new cavendish street|W1G|2"
+  },
+  "https://www.rightmove.co.uk/properties/95915964#/?channel=RES_LET": {
+    "date": "2026-12-18",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "marylebone road|NW1|4"
+  },
+  "https://www.onthemarket.com/details/20830446/": {
+    "date": "2026-12-18",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "wharf road|N1|3"
+  },
+  "https://www.onthemarket.com/details/20982996/": {
+    "date": "2026-12-18",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96580917#/?channel=RES_LET": {
+    "date": "2026-12-18",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/7079895/": {
+    "date": "2026-12-18",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
   }
 }
