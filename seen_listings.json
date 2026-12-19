@@ -1578,5 +1578,20 @@
     "date": "2026-12-18",
     "price": "1,400 pcm (£323 pw)",
     "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96600249#/?channel=RES_LET": {
+    "date": "2026-12-19",
+    "price": "£5,500 pcm\n£1,269 pw",
+    "sig": "wimpole street|W1G|2"
+  },
+  "https://www.rightmove.co.uk/properties/94272771#/?channel=RES_LET": {
+    "date": "2026-12-19",
+    "price": "£3,500 pcm\n£808 pw",
+    "sig": "emperors gate|SW7|2"
+  },
+  "https://www.onthemarket.com/details/20989480/": {
+    "date": "2026-12-19",
+    "price": "1,500 pcm (£346 pw)",
+    "sig": null
   }
 }
