@@ -5148,5 +5148,15 @@
     "date": "2026-12-19",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": null
+  },
+  "https://www.onthemarket.com/details/20788846/": {
+    "date": "2026-12-20",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "fleet street|EC4A|2"
+  },
+  "https://www.onthemarket.com/details/20991195/": {
+    "date": "2026-12-20",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
   }
 }

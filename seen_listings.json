@@ -1,129 +1,4 @@
 {
-  "https://www.rightmove.co.uk/properties/94545579#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£4,000 pcm\n£923 pw",
-    "sig": "floral street|WC2E|2"
-  },
-  "https://www.rightmove.co.uk/properties/157208378#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£5,750 pcm\n£1,327 pw",
-    "sig": "dufours place|W1F|3"
-  },
-  "https://www.rightmove.co.uk/properties/94511121#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£5,250 pcm\n£1,212 pw",
-    "sig": "charlotte street|W1T|3"
-  },
-  "https://www.rightmove.co.uk/properties/95505945#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£4,299 pcm\n£992 pw",
-    "sig": "penfold street|NW8|2"
-  },
-  "https://www.rightmove.co.uk/properties/95663820#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£6,000 pcm\n£1,385 pw",
-    "sig": "albany street|NW1|5"
-  },
-  "https://www.rightmove.co.uk/properties/95667084#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£2,500 pcm\n£577 pw",
-    "sig": "osnaburgh street|NW1|2"
-  },
-  "https://www.rightmove.co.uk/properties/94507956#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£4,600 pcm\n£1,062 pw",
-    "sig": "lyall street|SW1X|2"
-  },
-  "https://www.rightmove.co.uk/properties/95660493#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£2,800 pcm\n£646 pw",
-    "sig": "doric way|NW1|3"
-  },
-  "https://www.onthemarket.com/details/20592859/": {
-    "date": "2026-11-20",
-    "price": "4,225 pcm (£975 pw)",
-    "sig": "acton street|WC1X|3"
-  },
-  "https://www.rightmove.co.uk/properties/95241246#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£3,250 pcm\n£750 pw",
-    "sig": "new north street|WC1N|3"
-  },
-  "https://www.rightmove.co.uk/properties/95665959#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£8,667 pcm\n£2,000 pw",
-    "sig": "thurloe square|SW7|5"
-  },
-  "https://www.onthemarket.com/details/3173453/": {
-    "date": "2026-11-20",
-    "price": "3,000 pcm (£692 pw)",
-    "sig": "gloucester road|SW7|2"
-  },
-  "https://www.onthemarket.com/details/20787357/": {
-    "date": "2026-11-20",
-    "price": "8,498 pcm (£1,961 pw)",
-    "sig": "osten mews|SW7|4"
-  },
-  "https://www.rightmove.co.uk/properties/94836294#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£4,329 pcm\n£999 pw",
-    "sig": "queen s gate|SW7|2"
-  },
-  "https://www.onthemarket.com/details/20582733/": {
-    "date": "2026-11-20",
-    "price": "4,500 pcm (£1,038 pw)",
-    "sig": "kynance mews|SW7|2"
-  },
-  "https://www.rightmove.co.uk/properties/93373785#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£11,999 pcm\n£2,769 pw\nNEW LISTING",
-    "sig": "queen s gate|SW7|4"
-  },
-  "https://www.onthemarket.com/details/20788846/": {
-    "date": "2026-11-20",
-    "price": "4,200 pcm (£969 pw)",
-    "sig": "fleet street|EC4A|2"
-  },
-  "https://www.onthemarket.com/details/20598719/": {
-    "date": "2026-11-20",
-    "price": "3,000 pcm (£692 pw)",
-    "sig": "oldstreet|EC1V|2"
-  },
-  "https://www.onthemarket.com/details/20210345/": {
-    "date": "2026-11-20",
-    "price": "6,000 pcm (£1,385 pw)",
-    "sig": null
-  },
-  "https://www.rightmove.co.uk/properties/93325410#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£3,000 pcm\n£692 pw",
-    "sig": null
-  },
-  "https://www.onthemarket.com/details/20793079/": {
-    "date": "2026-11-20",
-    "price": "3,500 pcm (£808 pw)",
-    "sig": null
-  },
-  "https://www.rightmove.co.uk/properties/94531938#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£3,500 pcm\n£808 pw",
-    "sig": null
-  },
-  "https://www.rightmove.co.uk/properties/94841076#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£4,700 pcm\n£1,085 pw",
-    "sig": null
-  },
-  "https://www.onthemarket.com/details/20380034/": {
-    "date": "2026-11-20",
-    "price": "4,550 pcm (£1,050 pw)",
-    "sig": null
-  },
-  "https://www.rightmove.co.uk/properties/95580813#/?channel=RES_LET": {
-    "date": "2026-11-20",
-    "price": "£13,000 pcm\n£3,000 pw",
-    "sig": null
-  },
   "https://www.rightmove.co.uk/properties/95723664#/?channel=RES_LET": {
     "date": "2026-11-21",
     "price": "£2,900 pcm\n£669 pw",
@@ -1592,6 +1467,66 @@
   "https://www.onthemarket.com/details/20989480/": {
     "date": "2026-12-19",
     "price": "1,500 pcm (£346 pw)",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/157208378#/?channel=RES_LET": {
+    "date": "2026-12-20",
+    "price": "£5,750 pcm\n£1,327 pw",
+    "sig": "dufours place|W1F|3"
+  },
+  "https://www.rightmove.co.uk/properties/94511121#/?channel=RES_LET": {
+    "date": "2026-12-20",
+    "price": "£5,250 pcm\n£1,212 pw",
+    "sig": "charlotte street|W1T|3"
+  },
+  "https://www.rightmove.co.uk/properties/94507956#/?channel=RES_LET": {
+    "date": "2026-12-20",
+    "price": "£4,600 pcm\n£1,062 pw",
+    "sig": "lyall street|SW1X|2"
+  },
+  "https://www.rightmove.co.uk/properties/95660493#/?channel=RES_LET": {
+    "date": "2026-12-20",
+    "price": "£2,800 pcm\n£646 pw",
+    "sig": "doric way|NW1|3"
+  },
+  "https://www.rightmove.co.uk/properties/96597768#/?channel=RES_LET": {
+    "date": "2026-12-20",
+    "price": "£3,500 pcm\n£808 pw",
+    "sig": "gloucester road|SW7|2"
+  },
+  "https://www.rightmove.co.uk/properties/95665959#/?channel=RES_LET": {
+    "date": "2026-12-20",
+    "price": "£8,667 pcm\n£2,000 pw",
+    "sig": "thurloe square|SW7|5"
+  },
+  "https://www.rightmove.co.uk/properties/95877528#/?channel=RES_LET": {
+    "date": "2026-12-20",
+    "price": "£5,417 pcm\n£1,250 pw",
+    "sig": "queen s gate|SW7|2"
+  },
+  "https://www.rightmove.co.uk/properties/93373785#/?channel=RES_LET": {
+    "date": "2026-12-20",
+    "price": "£11,999 pcm\n£2,769 pw\nNEW LISTING",
+    "sig": "queen s gate|SW7|4"
+  },
+  "https://www.onthemarket.com/details/20210345/": {
+    "date": "2026-12-20",
+    "price": "6,000 pcm (£1,385 pw)",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/93325410#/?channel=RES_LET": {
+    "date": "2026-12-20",
+    "price": "£3,000 pcm\n£692 pw",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96616485#/?channel=RES_LET": {
+    "date": "2026-12-20",
+    "price": "£4,983 pcm\n£1,150 pw",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/20380034/": {
+    "date": "2026-12-20",
+    "price": "4,550 pcm (£1,050 pw)",
     "sig": null
   }
 }
