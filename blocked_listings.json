@@ -5158,5 +5158,35 @@
     "date": "2026-12-20",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96637428#/?channel=RES_LET": {
+    "date": "2026-12-21",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "great cumberland mews|W1H|2"
+  },
+  "https://www.rightmove.co.uk/properties/96105192#/?channel=RES_LET": {
+    "date": "2026-12-21",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "merchant square east|W2|2"
+  },
+  "https://www.rightmove.co.uk/properties/139115414#/?channel=RES_LET": {
+    "date": "2026-12-21",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "grand central|NW1|2"
+  },
+  "https://www.rightmove.co.uk/properties/96643401#/?channel=RES_LET": {
+    "date": "2026-12-21",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96626553#/?channel=RES_LET": {
+    "date": "2026-12-21",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/21006462/": {
+    "date": "2026-12-21",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
   }
 }
