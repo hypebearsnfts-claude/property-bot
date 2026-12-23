@@ -5193,5 +5193,25 @@
     "date": "2026-12-22",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": "bedford street|WC2E|2"
+  },
+  "https://www.rightmove.co.uk/properties/96594120#/?channel=RES_LET": {
+    "date": "2026-12-23",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "fisherton street|NW8|2"
+  },
+  "https://www.onthemarket.com/details/20862031/": {
+    "date": "2026-12-23",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "queens gate|SW7|2"
+  },
+  "https://www.rightmove.co.uk/properties/96684855#/?channel=RES_LET": {
+    "date": "2026-12-23",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
+  },
+  "https://www.onthemarket.com/details/21007771/": {
+    "date": "2026-12-23",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
   }
 }
