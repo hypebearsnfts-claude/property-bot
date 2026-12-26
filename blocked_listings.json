@@ -5228,5 +5228,10 @@
     "date": "2026-12-25",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": null
+  },
+  "https://www.onthemarket.com/details/21038139/": {
+    "date": "2026-12-26",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "9 clerkenwell road|EC1M|2"
   }
 }
