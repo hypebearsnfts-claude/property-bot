@@ -1,69 +1,4 @@
 {
-  "https://www.rightmove.co.uk/properties/94521009#/?channel=RES_LET": {
-    "date": "2026-11-27",
-    "price": "£3,200 pcm\n£738 pw",
-    "sig": "agar street|WC2N|2"
-  },
-  "https://www.rightmove.co.uk/properties/94861908#/?channel=RES_LET": {
-    "date": "2026-11-27",
-    "price": "£4,500 pcm\n£1,038 pw",
-    "sig": "chesham street|SW1X|2"
-  },
-  "https://www.rightmove.co.uk/properties/172509041#/?channel=RES_LET": {
-    "date": "2026-11-27",
-    "price": "£3,696 pcm\n£853 pw",
-    "sig": "cubitt street|WC1X|3"
-  },
-  "https://www.rightmove.co.uk/properties/94810239#/?channel=RES_LET": {
-    "date": "2026-11-27",
-    "price": "£3,300 pcm\n£762 pw",
-    "sig": "glynde reach|WC1H|2"
-  },
-  "https://www.rightmove.co.uk/properties/98631332#/?channel=RES_LET": {
-    "date": "2026-11-27",
-    "price": "£4,095 pcm\n£945 pw",
-    "sig": "gray s inn road|WC1X|2"
-  },
-  "https://www.rightmove.co.uk/properties/95923404#/?channel=RES_LET": {
-    "date": "2026-11-27",
-    "price": "£4,299 pcm\n£992 pw",
-    "sig": "harcourt terrace|SW10|2"
-  },
-  "https://www.rightmove.co.uk/properties/90278715#/?channel=RES_LET": {
-    "date": "2026-11-27",
-    "price": "£5,417 pcm\n£1,250 pw",
-    "sig": "courtfield road|SW7|3"
-  },
-  "https://www.rightmove.co.uk/properties/95932377#/?channel=RES_LET": {
-    "date": "2026-11-27",
-    "price": "£3,618 pcm\n£835 pw",
-    "sig": "gloucester terrace|W2|2"
-  },
-  "https://www.rightmove.co.uk/properties/165210122#/?channel=RES_LET": {
-    "date": "2026-11-27",
-    "price": "£5,500 pcm\n£1,269 pw",
-    "sig": "queens gardens|W2|3"
-  },
-  "https://www.rightmove.co.uk/properties/95928495#/?channel=RES_LET": {
-    "date": "2026-11-27",
-    "price": "£8,500 pcm\n£1,962 pw",
-    "sig": "radnor mews|W2|4"
-  },
-  "https://www.onthemarket.com/details/18816597/": {
-    "date": "2026-11-27",
-    "price": "3,696 pcm (£853 pw)",
-    "sig": null
-  },
-  "https://www.onthemarket.com/details/20274750/": {
-    "date": "2026-11-27",
-    "price": "3,500 pcm (£808 pw)",
-    "sig": null
-  },
-  "https://www.onthemarket.com/details/20641669/": {
-    "date": "2026-11-27",
-    "price": "3,000 pcm (£692 pw)",
-    "sig": null
-  },
   "https://www.rightmove.co.uk/properties/95570751#/?channel=RES_LET": {
     "date": "2026-11-28",
     "price": "£3,532 pcm\n£815 pw",
@@ -1483,5 +1418,45 @@
     "date": "2026-12-26",
     "price": "2,399 pcm (£554 pw)",
     "sig": "169 gloucester place 6dx|NW1|2"
+  },
+  "https://www.rightmove.co.uk/properties/94521009#/?channel=RES_LET": {
+    "date": "2026-12-27",
+    "price": "£3,200 pcm\n£738 pw",
+    "sig": "agar street|WC2N|2"
+  },
+  "https://www.rightmove.co.uk/properties/94861908#/?channel=RES_LET": {
+    "date": "2026-12-27",
+    "price": "£4,500 pcm\n£1,038 pw",
+    "sig": "chesham street|SW1X|2"
+  },
+  "https://www.rightmove.co.uk/properties/94810239#/?channel=RES_LET": {
+    "date": "2026-12-27",
+    "price": "£3,300 pcm\n£762 pw",
+    "sig": "glynde reach|WC1H|2"
+  },
+  "https://www.rightmove.co.uk/properties/98631332#/?channel=RES_LET": {
+    "date": "2026-12-27",
+    "price": "£4,095 pcm\n£945 pw",
+    "sig": "gray s inn road|WC1X|2"
+  },
+  "https://www.rightmove.co.uk/properties/96603312#/?channel=RES_LET": {
+    "date": "2026-12-27",
+    "price": "£4,095 pcm\n£945 pw",
+    "sig": "gloucester terrace|W2|2"
+  },
+  "https://www.onthemarket.com/details/20641669/": {
+    "date": "2026-12-27",
+    "price": "3,000 pcm (£692 pw)",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96607206#/?channel=RES_LET": {
+    "date": "2026-12-27",
+    "price": "£3,100 pcm\n£715 pw",
+    "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96797907#/?channel=RES_LET": {
+    "date": "2026-12-27",
+    "price": "£4,000 pcm\n£923 pw",
+    "sig": null
   }
 }

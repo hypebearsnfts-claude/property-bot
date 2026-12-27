@@ -5233,5 +5233,20 @@
     "date": "2026-12-26",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": "9 clerkenwell road|EC1M|2"
+  },
+  "https://www.rightmove.co.uk/properties/96796764#/?channel=RES_LET": {
+    "date": "2026-12-27",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "1 fareham street|W1F|3"
+  },
+  "https://www.rightmove.co.uk/properties/96797172#/?channel=RES_LET": {
+    "date": "2026-12-27",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "ebury|SW1V|2"
+  },
+  "https://www.onthemarket.com/details/21040856/": {
+    "date": "2026-12-27",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "gasholders building|N1C|3"
   }
 }
