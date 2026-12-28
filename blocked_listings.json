@@ -5248,5 +5248,15 @@
     "date": "2026-12-27",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": "gasholders building|N1C|3"
+  },
+  "https://www.rightmove.co.uk/properties/96802863#/?channel=RES_LET": {
+    "date": "2026-12-28",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "hexagon|WC2B|2"
+  },
+  "https://www.rightmove.co.uk/properties/88003098#/?channel=RES_LET": {
+    "date": "2026-12-28",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
   }
 }
