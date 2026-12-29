@@ -5258,5 +5258,15 @@
     "date": "2026-12-28",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": null
+  },
+  "https://www.onthemarket.com/details/21045921/": {
+    "date": "2026-12-29",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "three kings yard|W1K|2"
+  },
+  "https://www.rightmove.co.uk/properties/96685263#/?channel=RES_LET": {
+    "date": "2026-12-29",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": null
   }
 }
