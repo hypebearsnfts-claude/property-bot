@@ -54,6 +54,17 @@ jobs:
           OPENRENT_PROXY:              ${{ secrets.OPENRENT_PROXY }}
         run: python scheduler.py
 
+      - name: File passed_runs CSVs into one folder per year
+        if: always()
+        run: |
+          # passed_runs/passed_2026-12-29_1948.csv -> passed_runs/2026/passed_2026-12-29_1948.csv
+          shopt -s nullglob
+          for f in passed_runs/passed_*.csv; do
+            y="${f#passed_runs/passed_}"; y="${y:0:4}"
+            mkdir -p "passed_runs/$y"
+            git mv "$f" "passed_runs/$y/" 2>/dev/null || mv "$f" "passed_runs/$y/"
+          done
+
       - name: Commit updated seen_listings.json and enquiry_log.json
         if: always()
         run: |
