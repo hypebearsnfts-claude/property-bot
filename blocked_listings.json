@@ -5288,5 +5288,10 @@
     "date": "2026-12-30",
     "reason": "detail-keyword (porter/concierge/unfurnished)",
     "sig": null
+  },
+  "https://www.rightmove.co.uk/properties/96883614#/?channel=RES_LET": {
+    "date": "2026-12-31",
+    "reason": "detail-keyword (porter/concierge/unfurnished)",
+    "sig": "hyde park crescent|W2|2"
   }
 }
